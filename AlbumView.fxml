@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="photos.app.AlbumViewController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    
+    <Label fx:id="albumTitleLabel" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    
+    <ScrollPane fitToWidth="true" prefHeight="400" style="-fx-background-color: transparent;">
+        <TilePane fx:id="photoGrid" hgap="15" vgap="15" prefColumns="3" tileAlignment="TOP_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+        </TilePane>
+    </ScrollPane>
+    
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Add Photo" onAction="#handleAddPhoto"/>
+        <Button text="Remove Photo" onAction="#handleRemovePhoto"/>
+        <Button text="Edit Caption" onAction="#handleEditCaption"/>
+        <Button text="Add Tag" onAction="#handleAddTag" style="-fx-base: #f1c40f;"/>
+        <Button text="Slideshow" onAction="#handleSlideshow" style="-fx-base: #3498db; -fx-text-fill: white;"/>
+        <Button text="Back to Albums" onAction="#handleBack"/>
+    </HBox>
+</VBox>

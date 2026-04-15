@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" alignment="CENTER" style="-fx-background-color: #2c3e50;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="photos.app.SlideshowController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    
+    <Label fx:id="photoInfoLabel" text="Slideshow" style="-fx-text-fill: white; -fx-font-size: 16px;"/>
+    
+    <StackPane VBox.vgrow="ALWAYS" style="-fx-background-color: black; -fx-border-color: #34495e; -fx-border-width: 5;">
+        <ImageView fx:id="displayArea" fitWidth="600" fitHeight="450" preserveRatio="true" />
+    </StackPane>
+    
+    <HBox spacing="20" alignment="CENTER">
+        <Button fx:id="prevBtn" text="&lt; Previous" onAction="#handlePrev" prefWidth="120" style="-fx-font-weight: bold;"/>
+        <Button text="Exit Slideshow" onAction="#handleBack" prefWidth="150" style="-fx-base: #e74c3c; -fx-text-fill: white;"/>
+        <Button fx:id="nextBtn" text="Next &gt;" onAction="#handleNext" prefWidth="120" style="-fx-font-weight: bold;"/>
+    </HBox>
+</VBox>
